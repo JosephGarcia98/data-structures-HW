@@ -1,0 +1,90 @@
+10 numbers in almost sorted order
+1 4 3 8 2 5 7 10 9 6
+After bubble sort:1 2 3 4 5 6 7 8 9 10 
+The bubble sort swapped 11 times
+After quick sort:1 2 3 4 5 6 7 8 9 10 
+The quick sort swapped 19 times
+After selection sort:1 2 3 4 5 6 7 8 9 10 
+The selection sort swapped 17 times
+The bubble sort was the most efficient sort for this array
+
+10 numbers in random order
+2 10 4 6 7 1 9 8 5 3
+After bubble sort:1 2 3 4 5 6 7 8 9 10 
+The bubble sort swapped 23 times
+After quick sort:1 2 3 4 5 6 7 8 9 10 
+The quick sort swapped 14 times
+After selection sort:1 2 3 4 5 6 7 8 9 10 
+The selection sort swapped 25 times
+The quick sort was the most efficient sort for this array
+
+10 numbers in reverse order
+10 5 8 9 3 7 4 6 2 1 
+After bubble sort:1 2 3 4 5 6 7 8 9 10 
+The bubble sort swapped 36 times
+After quick sort:1 2 3 4 5 6 7 8 9 10 
+The quick sort swapped 20 times
+After selection sort:1 2 3 4 5 6 7 8 9 10 
+The selection sort swapped 36 times
+The quick sort was the most efficient sort for this array
+
+30 numbers in almost sorted order
+21 31 23 24 25 26 27 28 22 30 44 32 33 29 35 36 34 38 42 40 41 39 43 37 45 46 47 48 49 50 
+After bubble sort:21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 
+The bubble sort swapped 44 times
+After quick sort:21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 
+The quick sort swapped 236 times
+After selection sort:21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 
+The selection sort swapped 60 times
+The bubble sort was the most efficient sort for this array
+
+30 numbers in random order
+24 43 34 26 32 42 36 35 22 49 30 50 28 45 37 46 48 29 44 27 40 47 33 25 41 39 21 31 38 23
+After bubble sort:21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 
+The bubble sort swapped 229 times
+After quick sort:21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 
+The quick sort swapped 66 times
+After selection sort:21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 
+The selection sort swapped 235 times
+The quick sort was the most efficient sort for this array
+
+30 numbers in reverse order
+50 31 48 47 38 45 44 43 42 34 40 39 22 37 36 35 29 46 32 26 30 49 28 27 41 25 24 23 33 21 
+After bubble sort:21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 
+The bubble sort swapped 333 times
+After quick sort:21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 
+The quick sort swapped 107 times
+After selection sort:21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 
+The selection sort swapped 333 times
+The quick sort was the most efficient sort for this array
+
+50 numbers in almost sorted order
+51 94 53 89 55 56 57 58 92 60 61 52 63 64 65 66 82 68 69 70 71 62 73 74 75 67 85 78 79 80 81 54 83 84 77 86 87 88 97 90 91 59 93 72 95 96 76 98 99 100 
+After bubble sort:51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 
+The bubble sort swapped 258 times
+After quick sort:51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 
+The quick sort swapped 290 times
+After selection sort:51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 
+The selection sort swapped 268 times
+The bubble sort was the most efficient sort for this array
+
+50 numbers in random order
+73 54 88 99 66 59 77 98 51 52 60 79 85 68 81 95 70 72 80 61 82 65 89 55 100 84 71 63 74 69 67 83 97 96 53 56 93 76 57 64 58 90 86 91 62 94 75 87 78 92 
+After bubble sort:51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 
+The bubble sort swapped 545 times
+After quick sort:51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 
+The quick sort swapped 210 times
+After selection sort:51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 
+The selection sort swapped 551 times
+The quick sort was the most efficient sort for this array
+
+50 numbers in reverse order
+100 54 98 97 96 72 94 93 90 91 62 89 88 87 86 92 84 83 82 81 80 79 95 77 76 75 74 73 99 71 70 69 68 67 78 65 64 63 66 85 60 59 58 57 56 55 61 53 52 51 
+After bubble sort:51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 
+The bubble sort swapped 1041 times
+After quick sort:51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 
+The quick sort swapped 218 times
+After selection sort:51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 
+The selection sort swapped 1041 times
+The quick sort was the most efficient sort for this array
+
